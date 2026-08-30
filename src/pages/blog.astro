@@ -8,8 +8,7 @@ import BlogTile from '../components/BlogTile.astro';
 import { getCollection } from 'astro:content';
 const allBlogPosts = await getCollection('blog');
 const favoriteBlogPosts = await getCollection('blog', ({ data }) => {
-  return data.favorite == true;
-});
+  return data.favorite == true; });
 ---
 <Layout title="Blog | Kevin Cordero">
 	<main>
