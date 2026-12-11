@@ -26,3 +26,9 @@ pnpm-debug.log*
 # vscode stuff
 .vscode/
 \n.astro
+
+# resume stuff
+public/resume/resume.*
+!public/resume/resume.pdf
+!public/resume/resume.tex
+

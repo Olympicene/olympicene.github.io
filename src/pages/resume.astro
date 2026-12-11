@@ -25,7 +25,12 @@ import BlogThumbnail from '../components/BlogTile.astro';
 		</HeaderTile>
 
 			<HeaderTile title='Resume'>
-				<iframe src="https://drive.google.com/file/d/1GnP5c7R-qFaoLDszBvQmvRM8HQIuvyxU/preview" width="100%" height="480" allow="autoplay"></iframe>
+				<div class="resume-links">
+					<a href="/resume/resume.pdf">Download PDF</a> · <a href="https://github.com/Olympicene/olympicene.github.io/blob/main/public/resume/resume.tex">LaTeX source</a>
+				</div>
+				<object data="/resume/resume.pdf" type="application/pdf" width="100%" height="800">
+					<p>Your browser can't display PDFs inline — <a href="/resume/resume.pdf">download the resume instead</a>.</p>
+				</object>
 			</HeaderTile>
 		</div>
 	</main>
@@ -46,6 +51,10 @@ import BlogThumbnail from '../components/BlogTile.astro';
 
 	.important {
 		text-decoration: underline;
+	}
+
+	object {
+		border: none;
 	}
 
 	.email {

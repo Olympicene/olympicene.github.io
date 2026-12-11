@@ -1,0 +1,208 @@
+%-------------------------
+% Resume in Latex
+% Author : Kevin Cordero
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-8pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Kevin Cordero} \\ \vspace{1pt}
+    \small (872) 212-7345 $|$ \href{mailto:kjcordero@proton.me}{\underline{kjcordero@proton.me}} $|$
+    \href{https://olympicene.dev}{\underline{olympicene.dev}} $|$
+    \href{https://linkedin.com/in/kevin-cordero}{\underline{linkedin.com/in/kevin-cordero}} $|$
+    \href{https://github.com/Olympicene}{\underline{github.com/Olympicene}}
+\end{center}
+
+%-----------RELEVANT WORK EXPERIENCE-----------
+\section{Relevant Work Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Engineer}{April 2025 -- December 2026}
+      {Messaging Team, TIBCO}{}
+      \resumeItemListStart
+        \resumeItem{Built and shipped gemsctl, the official CLI for GEMS, a management and monitoring system adopted by 30+ enterprise customers who use TIBCO's core messaging product. Took it from an outline to a cross-platform release, owning it end to end in Go.}
+        \resumeItem{Drove security hardening and reliability for GEMS: designed and shipped read-only mode, remediated 3 vulnerabilities, and resolved 10+ production issues across container runtimes (Podman, Docker), OSes (Linux, Windows, MacOS), and storage environments.}
+        \resumeItem{Saved 60+ hours of manual QA per release cycle by automated cross-platform testing with agents. Built a local-first pipeline running 100+ automated tests on every build, hooked to an AI agent swarm that turns tickets into validated fixes. Accelerated release cadence with 38\% of changes shipped same-day.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Cybersecurity Research Assistant}{June 2024 -- December 2024}
+      {Systems and Internet Security Laboratory, UIC}{Chicago, IL}
+      \resumeItemListStart
+        \resumeItem{Automated threat actor activity using Ansible and MITRE's Caldera to support red team signature collection and provide over 30+ variants of unique data for Machine Learning Anomaly Detection}
+        \resumeItem{Exploited over 20 known vulnerabilities and exposures in order to test intrusion detection software}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Teaching Assistant}{August 2024 -- December 2024}
+      {Department of Computer Science, UIC}{Chicago, IL}
+      \resumeItemListStart
+        \resumeItem{Supported classrooms of 100 students in debugging SQL, Python, F\#, and Go during lecture and through regular office hours in CS Programming Language Design}
+        \resumeItem{Assisted instructors by proofreading lab material, grading exams, and testing code of over 300 students}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Web Application Developer}{June 2022 -- May 2024}
+      {Technology Solutions, UIC}{Chicago, IL}
+      \resumeItemListStart
+        \resumeItem{Built a real time Course Evaluation dashboard used by 2 departments using MongoDB and Node.js}
+        \resumeItem{Led development in updating and maintaining a time tracking site used by over 3,000 UIC staff}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Illinois at Chicago (UIC)}{Chicago, IL}
+      {Bachelor of Science in Computer Science, GPA: 3.81/4.00}{December 2024}
+      \resumeItemListStart
+        \resumeItem{Relevant Coursework: Systems Programming, Software Engineering, Intro to Networking, Network Security, Secure Web Development, Systems Performance, Principles of Concurrent Computing}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{\href{https://olympicene.dev/blog/a-look-at-my-homelab}{\underline{Homelab}}} $|$ \emph{Proxmox, Docker, LXC, ZFS, Nginx}}{January 2025 -- Present}
+          \resumeItemListStart
+            \resumeItem{Built and maintain a multi-node homelab centered on a Dell PowerEdge R230 running Proxmox, self-hosting 10+ services as Docker and LXC containers with 8TB of ZFS RAID 1 storage}
+            \resumeItem{Deployed an automated media stack (Jellyfin, Radarr, Sonarr, Prowlarr, Bazarr, Jellyseerr) behind an Nginx reverse proxy, and configured a Raspberry Pi as a Pi-hole DNS/DHCP server for network-wide ad blocking}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{\href{https://r3wind.chat}{\underline{Chat Rewind}}} $|$ \emph{Astro, React.js, Qwen WebLLM}}{August 2024 -- December 2024}
+          \resumeItemListStart
+            \resumeItem{Developed a privacy-focused application that creates a Spotify-like-Wrapped on Whatsapp chat archives with in-browser scripts and LLM model through data visualizations}
+            \resumeItem{Deployed the website on a scale to zero service supporting theoretical thousands of users}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+%-----------LEADERSHIP AND EXTRACURRICULARS-----------
+\section{Leadership and Extracurriculars}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Lead Web Developer}{July 2023 -- February 2025}
+      {SparkHacks Hackathon, UIC}{Chicago, IL}
+      \resumeItemListStart
+        \resumeItem{Led teams in the development of sparkhacks.org in Astro, helping attain funding totalling over \$40,000}
+        \resumeItem{Streamlined check-ins for over 400 hackers using a QRcode and management dashboard with Firebase}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming Languages}{: Go, Bash, C/C++, JavaScript, TypeScript, Python, SQL} \\
+     \textbf{Software/Frameworks}{: Git, Docker, Kubernetes, Helm, Podman, Node.js, Express, React.js, MongoDB, Ansible, Jenkins, Firebase, Prometheus, Tailwind, Astro, AWS}
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}
