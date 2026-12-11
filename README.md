@@ -4,6 +4,11 @@ Personal website and blog of Kevin Cordero, hosted at [olympicene.dev](https://o
 
 Posts, projects, and assorted thoughts on software, homelabbing, and whatever else I'm thinking of. My resume also lives here as a [LaTeX source](public/resume/resume.tex) compiled to PDF.
 
+## Requirements
+
+- Node.js 20+
+- [pdflatex](https://www.tug.org/texlive/) — optional, used to compile the resume PDF before `dev`/`build` (skipped with a warning if not installed). In CI the resume is compiled via [xu-cheng/latex-action](https://github.com/xu-cheng/latex-action) instead.
+
 ## Commands
 
 | Command         | Action                                      |

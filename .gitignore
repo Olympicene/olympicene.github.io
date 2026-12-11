@@ -29,6 +29,10 @@ pnpm-debug.log*
 
 # resume stuff
 public/resume/resume.*
-!public/resume/resume.pdf
 !public/resume/resume.tex
 
+
+# LaTeX build artifacts
+*.aux
+*.out
+public/resume/resume.log

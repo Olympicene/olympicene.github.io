@@ -3,8 +3,10 @@
   "type": "module",
   "version": "0.0.1",
   "scripts": {
+    "predev": "command -v pdflatex >/dev/null && pdflatex -interaction=nonstopmode -output-directory=public/resume public/resume/resume.tex || echo 'pdflatex not found, skipping resume build'",
     "dev": "astro dev",
     "start": "astro dev",
+    "prebuild": "command -v pdflatex >/dev/null && pdflatex -interaction=nonstopmode -output-directory=public/resume public/resume/resume.tex || echo 'pdflatex not found, skipping resume build'",
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro"
