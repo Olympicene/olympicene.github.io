@@ -7,7 +7,7 @@ Posts, projects, and assorted thoughts on software, homelabbing, and whatever el
 ## Requirements
 
 - Node.js 20+
-- [pdflatex](https://www.tug.org/texlive/) — optional, used to compile the resume PDF before `dev`/`build` (skipped with a warning if not installed). In CI the resume is compiled via [xu-cheng/latex-action](https://github.com/xu-cheng/latex-action) instead.
+- [pdflatex](https://www.tug.org/texlive/) - optional, used to compile the resume PDF before `dev`/`build` (skipped with a warning if not installed). In CI the resume is compiled via [xu-cheng/latex-action](https://github.com/xu-cheng/latex-action) instead.
 
 ## Commands
 
